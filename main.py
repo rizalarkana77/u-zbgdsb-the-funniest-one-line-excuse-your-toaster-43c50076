@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Finisher revision: entry line unchanged, validation kept strict.
 """make.fun entry: one-line toaster excuse (program/v1 text).
 
 Writes exactly one English line (<=160 chars) to entry.txt in
